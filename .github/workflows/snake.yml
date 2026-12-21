@@ -1,4 +1,4 @@
-name: Generate Snake
+name: Update profile artwork
 
 on:
   schedule:
@@ -14,6 +14,13 @@ jobs:
     permissions:
       contents: write
     steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Render animated public statistics
+        run: python3 stats.py
+        env:
+          GH_TOKEN: ${{ github.token }}
       - name: Generate snake SVGs
         uses: Platane/snk/svg-only@v3
         with:
@@ -21,6 +28,7 @@ jobs:
           outputs: |
             dist/snake.svg
             dist/snake-dark.svg?palette=github-dark
+            dist/starlight.svg?color_snake=%23f3b6d9&color_dots=%23201e34,%234d446f,%23736caf,%23ac97e6,%23dfceff
 
       - name: Push SVGs to output branch
         uses: crazy-max/ghaction-github-pages@v4
