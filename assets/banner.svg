@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" fill="none" role="img" aria-label="MisterK-QwQ">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#070d1a"/>
+      <stop offset="0.55" stop-color="#0c1a33"/>
+      <stop offset="1" stop-color="#071426"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1030 160) rotate(90) scale(200 240)">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="text" x1="64" y1="120" x2="660" y2="185" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f8fafc"/>
+      <stop offset="0.6" stop-color="#bae6fd"/>
+      <stop offset="1" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="chip" x1="955" y1="85" x2="1105" y2="235" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#12274a"/>
+      <stop offset="1" stop-color="#0a1628"/>
+    </linearGradient>
+    <linearGradient id="core" x1="1002" y1="132" x2="1058" y2="188" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7dd3fc"/>
+      <stop offset="1" stop-color="#2563eb"/>
+    </linearGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#64748b" fill-opacity="0.22"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="320" rx="22" fill="url(#bg)"/>
+  <rect width="1280" height="320" rx="22" fill="url(#dots)"/>
+  <rect x="1" y="1" width="1278" height="318" rx="21" stroke="#38bdf8" stroke-opacity="0.20" stroke-width="2"/>
+
+  <circle cx="1030" cy="160" r="200" fill="url(#glow)"/>
+
+  <!-- circuit traces -->
+  <g stroke="#38bdf8" stroke-opacity="0.42" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M880 64 H916 L942 90 V110"/>
+    <path d="M856 118 H900 L916 134 V160"/>
+    <path d="M880 262 H912 L938 236 V210"/>
+    <path d="M846 214 H894 L910 198 V184"/>
+    <path d="M1162 76 H1124 L1108 92 V110"/>
+    <path d="M1186 150 H1144 L1132 162 V186"/>
+    <path d="M1170 252 H1126 L1110 236 V210"/>
+    <path d="M760 44 V72 L786 98 H820"/>
+    <path d="M760 284 V256 L792 224 H826"/>
+  </g>
+  <g fill="#7dd3fc">
+    <circle cx="880" cy="64" r="4"/>
+    <circle cx="856" cy="118" r="4"/>
+    <circle cx="880" cy="262" r="4"/>
+    <circle cx="846" cy="214" r="4"/>
+    <circle cx="1162" cy="76" r="4"/>
+    <circle cx="1186" cy="150" r="4"/>
+    <circle cx="1170" cy="252" r="4"/>
+    <circle cx="760" cy="44" r="4"/>
+    <circle cx="760" cy="284" r="4"/>
+  </g>
+
+  <!-- MCU chip -->
+  <g stroke="#38bdf8" stroke-width="3" stroke-linecap="round" stroke-opacity="0.85">
+    <path d="M980 85 V59"/><path d="M1005 85 V59"/><path d="M1030 85 V59"/><path d="M1055 85 V59"/><path d="M1080 85 V59"/>
+    <path d="M980 235 V261"/><path d="M1005 235 V261"/><path d="M1030 235 V261"/><path d="M1055 235 V261"/><path d="M1080 235 V261"/>
+    <path d="M955 110 H929"/><path d="M955 135 H929"/><path d="M955 160 H929"/><path d="M955 185 H929"/><path d="M955 210 H929"/>
+    <path d="M1105 110 H1131"/><path d="M1105 135 H1131"/><path d="M1105 160 H1131"/><path d="M1105 185 H1131"/><path d="M1105 210 H1131"/>
+  </g>
+  <rect x="955" y="85" width="150" height="150" rx="20" fill="url(#chip)" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="2"/>
+  <rect x="971" y="101" width="118" height="118" rx="12" stroke="#1e3a5f" stroke-width="2"/>
+  <rect x="1002" y="132" width="56" height="56" rx="10" fill="url(#core)">
+    <animate attributeName="opacity" values="0.72;1;0.72" dur="4s" repeatCount="indefinite"/>
+  </rect>
+  <text x="1030" y="166" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, Consolas, monospace" font-size="15" font-weight="700" fill="#04101f">RV32</text>
+
+  <!-- text block -->
+  <text x="64" y="88" font-family="Cascadia Code, JetBrains Mono, Consolas, monospace" font-size="17" fill="#7dd3fc">// firmware · registers · rtos · game mods</text>
+  <text x="62" y="166" font-family="Segoe UI, Microsoft YaHei, PingFang SC, sans-serif" font-size="68" font-weight="800" letter-spacing="-1" fill="url(#text)">MisterK-QwQ</text>
+  <text x="64" y="206" font-family="Segoe UI, Microsoft YaHei, PingFang SC, sans-serif" font-size="21" fill="#cbd5e1">Embedded Systems · C / C++ · CH32V203 · STM32 · FreeRTOS</text>
+
+  <!-- tags -->
+  <g font-family="Cascadia Code, JetBrains Mono, Consolas, monospace" font-size="15" fill="#7dd3fc">
+    <rect x="64" y="236" width="92" height="32" rx="16" fill="#0f2a4a" stroke="#38bdf8" stroke-opacity="0.45"/>
+    <text x="110" y="257" text-anchor="middle">RISC-V</text>
+    <rect x="168" y="236" width="104" height="32" rx="16" fill="#0f2a4a" stroke="#38bdf8" stroke-opacity="0.45"/>
+    <text x="220" y="257" text-anchor="middle">FreeRTOS</text>
+    <rect x="284" y="236" width="80" height="32" rx="16" fill="#0f2a4a" stroke="#38bdf8" stroke-opacity="0.45"/>
+    <text x="324" y="257" text-anchor="middle">C++17</text>
+    <rect x="376" y="236" width="122" height="32" rx="16" fill="#0f2a4a" stroke="#38bdf8" stroke-opacity="0.45"/>
+    <text x="437" y="257" text-anchor="middle">PlatformIO</text>
+  </g>
+</svg>
